@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Lunero!
 
-<!--
-**lunero05/lunero05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Certified IT Systems Integration Specialist from Germany.
 
-Here are some ideas to get you started:
+I design and build modern software solutions with a focus on backend development, scalable infrastructure, and automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 What I work on
+
+- 🌐 Web Applications
+- 🔗 REST & WebSocket APIs
+- 🤖 Discord Applications
+- 🏗️ Server & Infrastructure
+- 🔐 Authentication & Security
+- ☁️ Windows Server & Linux Server
+- 🗄️ PostgreSQL & Database Design
+
+## 🛠️ Technologies
+
+**Languages**
+- JavaScript
+- HTML
+- CSS
+- SQL
+
+**Backend**
+- Node.js
+- Express
+- WebSockets
+- Better Auth
+
+**Frontend**
+- React
+- Vite
+
+**Infrastructure**
+- Windows Server
+- Linux
+- Nginx
+- Database Design & Management
+- Cloudflare (Workers, DNS, CDN, Secruity)
+- Git & GitHub
+- Docker (Learning)
+
+<sub>You can visit my website [Lunero05.com](https://lunero05.com/).</sub>
